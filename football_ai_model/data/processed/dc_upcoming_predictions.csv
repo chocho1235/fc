@@ -1,4 +1,1 @@
 date,league_code,home_team,away_team,dc_home_prob,dc_draw_prob,dc_away_prob,dc_lambda,dc_mu
-2026-11-30,SP1,Espanol,Getafe,0.391018,0.317195,0.291787,1.0325,0.8474
-2026-11-30,I1,Lecce,Atalanta,0.133062,0.248777,0.618161,0.6338,1.6638
-2026-11-30,I1,Cagliari,Milan,0.19647,0.249814,0.553716,0.9271,1.7152
