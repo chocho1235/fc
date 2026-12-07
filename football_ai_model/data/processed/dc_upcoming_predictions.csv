@@ -1,1 +1,4 @@
 date,league_code,home_team,away_team,dc_home_prob,dc_draw_prob,dc_away_prob,dc_lambda,dc_mu
+2026-12-07,SP1,Sevilla,Malaga,0.439209,0.257805,0.302987,1.4614,1.1682
+2026-12-07,I1,Venezia,Sassuolo,0.286809,0.283708,0.429483,1.0683,1.3654
+2026-12-07,I1,Fiorentina,Cagliari,0.527261,0.256275,0.216464,1.6575,0.9772
